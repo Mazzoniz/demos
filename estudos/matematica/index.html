@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Degrau: matemática passo a passo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#b79cff">
+<link rel="preload" href="fontes/titulo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header id="topo"><div><strong>Degrau</strong><span id="resumo"></span></div><a class="redondo" id="lista" href="#mapa" aria-label="Ver os módulos deste nível"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h8M4 12h12M4 18h16"/></svg></a></header>
+<canvas id="palco" aria-hidden="true"></canvas>
+<main id="tela" tabindex="-1"><p class="carregando">Abrindo o seu caminho…</p></main>
+<nav id="abas" aria-label="Seções">
+  <a href="#mapa">Níveis</a><a href="#provas">Provas</a><a href="#erros">Erros</a><a href="#progresso">Progresso</a>
+</nav>
+<noscript>Este site precisa de JavaScript ligado no navegador.</noscript>
+<script src="ponte.js" data-chave="degrau.v1" data-app="js/app.js"></script>
+</body>
+</html>
